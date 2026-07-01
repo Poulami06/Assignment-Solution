@@ -1,0 +1,22 @@
+h1 {
+    text-align: center;
+    border: solid;
+    background-color: rgb(231, 222, 52);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+* {
+    background-color: rgb(221, 245, 66);
+}
+
+
+h2 {
+    font-family: "Georgia", serif;
+}
+
+
+p {
+    font-family: cursive;
+    font-size: 16px;
+    line-height: 1.5;
+}
